@@ -1,7 +1,7 @@
 # alternativeTabellenkalkulation
-*Diese weicht ab von üblicher excel Funktionalität*
+*Diese weicht ab von üblicher Excel Funktionalität*
 
-# Hilfe
+# Hilfe Tabellenbearbeitung
 
 ## Inhaltsverzeichnis
 
@@ -14,7 +14,7 @@
 - [Spalte verschieben (Strg+V)](#spalte-verschieben)
 - [Variante anlegen](#variante-anlegen)
 - [File hinzuladen](#file-hinzuladen)
-
+- [Beispiele](#beispiel)
 ---
 ## Hilfe aufrufen   
 **`? on Click`:** Einmalig eingeschaltet â†’ Klick im Menü zeigt Hilfe des Menüeintrags.

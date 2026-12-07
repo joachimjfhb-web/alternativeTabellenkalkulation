@@ -10,10 +10,10 @@
 - [Rechenformel (für Spalte)](#rechenformel-für-spalte)
 - [Rechnen in einer Zelle](#rechnen-in-einer-zelle)
 - [Textwindow öffnen](#textwindow-öffnen)
-- [Zeilenhöhe angleichen (Strg+H)](#zeilenhöhe-angleichen-strgh)
-- [Spalte verschieben (Strg+V)](#spalte-verschieben-strgv)
+- [Zeilenhöhe angleichen (Strg+H)](#zeilenhöhe-angleichen)
+- [Spalte verschieben (Strg+V)](#spalte-verschieben)
 - [Variante anlegen](#variante-anlegen)
-- [File hinzuladen](#file--hinzuladen)
+- [File hinzuladen](#file-hinzuladen)
 
 ---
 ## Hilfe aufrufen   
@@ -106,14 +106,14 @@ Alle Zeilen des ausgewählten Bereichs werden an die Höhe der ersten Zeile des 
 
 Es wird ein Duplikat der aktuellen Variante angelegt. Danach müssen Spalten, Titel usw. für die neue Variante geändert werden.
 
-## File â†’ hinzuladen (`#VA`)
+## File hinzuladen (`#VA`)
 
 Wird als Variante(n) an die bestehenden Varianten angefügt. Die Varianten können über *Options â†’ weitere â†’ Sortierung* umsortiert werden.
 
 
-###Beispiel fuer Verwalten An- und Verkaeufe einer Aktie###  
+### Beispiel fuer Verwalten An- und Verkaeufe einer Aktie  
 
 ![Beispiel fuer Verwalten An und Verkaeufe einer Aktie](Beispiel Aktien.jpg)  
 ### Beispiel fuer Verwalten Strom,Wasser  
 
-![Beispiel fuer Verwalten Strom,Wasser](Beispiele/Beispiel Strom Wasser.jpg)
+![Beispiel fuer Verwalten Strom,Wasser](Beispiele/Beispiel Strom Wasser.jpg)  

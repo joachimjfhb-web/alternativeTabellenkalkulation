@@ -102,11 +102,11 @@ Alle Zeilen des ausgewählten Bereichs werden an die Höhe der ersten Zeile des 
 
 > **Achtung:** Gegebenenfalls Formeln (siehe Formelzeile) anpassen!
 
-## Variante anlegen (`#V`)
+## Variante anlegen
 
 Es wird ein Duplikat der aktuellen Variante angelegt. Danach müssen Spalten, Titel usw. für die neue Variante geändert werden.
 
-## File hinzuladen (`#VA`)
+## File hinzuladen
 
 Wird als Variante(n) an die bestehenden Varianten angefügt. Die Varianten können über *Options â†’ weitere â†’ Sortierung* umsortiert werden.
 
@@ -116,4 +116,4 @@ Wird als Variante(n) an die bestehenden Varianten angefügt. Die Varianten könn
 ![Beispiel fuer Verwalten An und Verkaeufe einer Aktie](Beispiel Aktien.jpg)  
 ### Beispiel fuer Verwalten Strom,Wasser  
 
-![Beispiel fuer Verwalten Strom,Wasser](Beispiele/Beispiel Strom Wasser.jpg)  
+![Beispiel fuer Verwalten Strom,Wasser](Beispiel Strom Wasser.jpg)  

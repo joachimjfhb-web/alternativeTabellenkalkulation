@@ -9,9 +9,9 @@
 - [Summe bilden (Strg+A)](#summe-bilden-strga)
 - [Rechenformel (für Spalte)](#rechenformel-für-spalte)
 - [Rechnen in einer Zelle](#rechnen-in-einer-zelle)
-- [Textwindow öffnen](#textwindow-öffnen-menu-1)
-- [Zeilenhöhe angleichen (Strg+H)](#zeilenhöhe-angleichen-strgh-menu-2)
-- [Spalte verschieben (Strg+V)](#spalte-verschieben)
+- [Textwindow öffnen](#textwindow-öffnen-menü-1)
+- [Zeilenhöhe angleichen (Strg+H)](#zeilenhöhe-angleichen-strgh-menü-2)
+- [Spalte verschieben (Strg+V)](#spalte-verschieben-strgv-menü-1)
 - [Variante anlegen](#variante-anlegen)
 - [File hinzuladen](#file-hinzuladen)
 - [Beispiele/Screens](#screenshots)
@@ -41,7 +41,9 @@
 
 ## Rechenformel (für Spalte)
 
-Die Rechenformel wird in einer Zelle in der Formelzeile eingetragen und wirkt für den darunterliegenden Spaltenbereich bis zur nächsten Formelzeile. Eine **Formelzeile** ist eine Zeile, die in Spalte `0` ein `F` enthält.
+Die Rechenformel wird in einer Zelle in der Formelzeile eingetragen und wirkt für den darunterliegenden Spaltenbereich bis zur nächsten Formelzeile.  
+Eine **Formelzeile** ist eine Zeile, die in Spalte `0` ein `F` enthält.  
+
 
 ### Bestandteile einer Formel
 Die Formel muss beginnen mit:
@@ -78,9 +80,10 @@ Die Formel muss beginnen mit:
 
 ## Rechnen in einer Zelle
 
+- Voraussetzung : Zelle enthält eine Formel
 - Mehrere Zahlen sind möglich, z. B. `zahl1+zahl2...` oder `zahl1+(zahl2*(zahl3-zahl4))`.
-- Das Ergebnis geht in die Rechenformel oder Summenbildung ein (siehe oben), wenn die Zelle ein `+` enthält.
-- **`F9`:** Rechnet und stellt das Ergebnis in die Zelle ein.
+- Das Ergebnis geht ggf. in die Rechenformel oder Summenbildung ein (siehe oben), wenn die Zelle ein `+` enthält.
+- **`F9`:** Rechnet die enthaltene Formel und stellt das Ergebnis in die Zelle ein.
 
 ## Textwindow öffnen (Menü `1`)
 

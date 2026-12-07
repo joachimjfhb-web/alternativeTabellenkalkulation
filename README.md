@@ -13,10 +13,10 @@
 - [Zeilenhöhe angleichen (Strg+H)](#zeilenhöhe-angleichen-strgh)
 - [Spalte verschieben (Strg+V)](#spalte-verschieben-strgv)
 - [Variante anlegen](#variante-anlegen)
-- [File â†’ hinzuladen](#file--hinzuladen)
+- [File hinzuladen](#file--hinzuladen)
 
 ---
-##Hilfe aufrufen##  
+## Hilfe aufrufen   
 **`? on Click`:** Einmalig eingeschaltet â†’ Klick im Menü zeigt Hilfe des Menüeintrags.
 
 ## Allgemeine Hinweise
@@ -28,11 +28,11 @@
 ## Summe bilden (`Strg+A`)
 
 ### 1. Summe eines ausgewählten Zeilen-/Spaltenbereichs
-- **Menüwahl:** Menü `2` â†’ *â€žSumme/Mittelâ€œ*
-- Die Summe wird im Fenster-FuÃŸbereich angezeigt.
+- **Menüwahl:** Menü `2` â†’ Summe/Mittel
+- Die Summe wird im Fenster-Fussbereich angezeigt.
 - Zusätzlich erscheint sie in der Summenzeile (siehe unten).
 
-### 2. Summenzeile mit Menüwahl â€žDurchrechnenâ€œ (Menü `1`)
+### 2. Summenzeile mit Menüwahl Durchrechnen (Menü `1`)
 **Voraussetzungen:**
 - Formelzeile (`F` in Spalte `0`)
 - `S` als letztes Zeichen in einer Spaltenformel der Formelzeile
@@ -114,6 +114,6 @@ Wird als Variante(n) an die bestehenden Varianten angefügt. Die Varianten könn
 ###Beispiel fuer Verwalten An- und Verkaeufe einer Aktie###  
 
 ![Beispiel fuer Verwalten An und Verkaeufe einer Aktie](Beispiel Aktien.jpg)  
-###Beispiel fuer Verwalten Strom,Wasser###  
+### Beispiel fuer Verwalten Strom,Wasser  
 
-![Beispiel fuer Verwalten Strom,Wasser](Beispiele/Beispiel Strom Wasser.jpg.jpg)
+![Beispiel fuer Verwalten Strom,Wasser](Beispiele/Beispiel Strom Wasser.jpg)

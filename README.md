@@ -14,10 +14,10 @@
 - [Spalte verschieben (Strg+V)](#spalte-verschieben)
 - [Variante anlegen](#variante-anlegen)
 - [File hinzuladen](#file-hinzuladen)
-- [Beispiele](#screenshots)
+- [Beispiele/Screens](#screenshots)
 ---
 ## Hilfe aufrufen   
-**`? on Click`:** Einmalig eingeschaltet â†’ Klick im Menü zeigt Hilfe des Menüeintrags.
+**`? on Click`:** Einmalig eingeschaltet Klick im Menü zeigt Hilfe des Menüeintrags.
 
 ## Allgemeine Hinweise
 
@@ -29,8 +29,8 @@
 
 ### 1. Summe eines ausgewählten Zeilen-/Spaltenbereichs
 - **Menüwahl:** Menü `2` â†’ Summe/Mittel
-- Die Summe wird im Fenster-Fussbereich angezeigt.
-- Zusätzlich erscheint sie in der Summenzeile (siehe unten).
+- Die Summe wird unten in Statuszeile angezeigt.
+- Zusätzlich erscheint sie ggf. in der Summenzeile (siehe unten).
 
 ### 2. Summenzeile mit Menüwahl Durchrechnen (Menü `1`)
 **Voraussetzungen:**
@@ -41,7 +41,7 @@
 
 ## Rechenformel (für Spalte)
 
-Die Rechenformel wird in einer Spalte in der Formelzeile eingetragen und wirkt für den darunterliegenden Spaltenbereich bis zur nächsten Formelzeile. Eine **Formelzeile** ist eine Zeile, die in Spalte `0` ein `F` enthält.
+Die Rechenformel wird in einer Zelle in der Formelzeile eingetragen und wirkt für den darunterliegenden Spaltenbereich bis zur nächsten Formelzeile. Eine **Formelzeile** ist eine Zeile, die in Spalte `0` ein `F` enthält.
 
 ### Bestandteile einer Formel
 Die Formel muss beginnen mit:
@@ -110,7 +110,7 @@ Es wird ein Duplikat der aktuellen Variante angelegt. Danach müssen Spalten, Ti
 
 Wird als Variante(n) an die bestehenden Varianten angefügt. Die Varianten können über *Options â†’ weitere â†’ Sortierung* umsortiert werden.
 
-ScreenShots
+## ScreenShots
 
 ### Beispiel fuer Verwalten An- und Verkaeufe einer Aktie  
 
@@ -118,3 +118,5 @@ ScreenShots
 ### Beispiel fuer Verwalten Strom,Wasser  
 
 ![Beispiel fuer Verwalten Strom,Wasser](Beispiel Strom Wasser.jpg)  
+
+![Beispiel fuer Verwalten Wohnfläche](Wohnraum.jpg)

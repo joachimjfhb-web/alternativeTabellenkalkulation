@@ -1,9 +1,9 @@
 # alternativeTabellenkalkulation
 Diese weicht ab von üblicher excel Funktionalität
-Hilfe
+Hilfe aufrufen
 ? on Click : einmalig eingeschaltet  --> click im Menu zeigt Hilfe des Menueintrags
 
-allg. Hinweise
+<u>allg. Hinweise </u>
 rechter Mausklick in Fix-Zeile --> Menu     1  
 Menu 1 Einträge bearbeiten die die gesamte Tabelle betreffen
 rechter Mausklick im variablen Zeilenbereich --> Menu   2  
@@ -17,12 +17,12 @@ zusätzlich in Summenzeile (s.u.)
 
 2. Summenzeile mit Menuwahl "Durchrechnen"    1  
 Voraussetzungen :
-⦁	Formelzeile  ( "F" in Spalte 0 )
+⦁	Formelzeile  ( **"F"** in Spalte 0 )
 ⦁	"S" als letztes Zeichen in einer Spaltenformel der Formelzeile
 ⦁	"S" in Spalte 0 der gewünschten Summenzeile
 beim Start wird automatisch durchgerechnet
 
-Rechenformel (für Spalte)
+<big>Rechenformel (für Spalte)</big>
 die Rechenformel wird in einer Spalte in der Formelzeile eingetragen und wirkt für den 
 darunterliegenden Spaltenbereich bis zur nächsten Formelzeile
 Formelzeile ist eine Zeile , die in Spalte 0 ein "F" enthält
@@ -80,4 +80,4 @@ File --> hinzuladen		(#VA)
 wird als Variante(n) an die bestehenden Varianten angefügt
 Die Varianten können ( Options --> weitere --> Sortierung ) umsortiert werden
 
-
+![Beispiel fuer Verwalten An un Verkaeufe einer Aktie](Beispiel Aktien.jpg)

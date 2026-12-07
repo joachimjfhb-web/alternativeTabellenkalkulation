@@ -9,12 +9,12 @@
 - [Summe bilden (Strg+A)](#summe-bilden-strga)
 - [Rechenformel (für Spalte)](#rechenformel-für-spalte)
 - [Rechnen in einer Zelle](#rechnen-in-einer-zelle)
-- [Textwindow öffnen](#textwindow-öffnen)
-- [Zeilenhöhe angleichen (Strg+H)](#zeilenhöhe-angleichen)
+- [Textwindow öffnen](#textwindow-öffnen-menu-1)
+- [Zeilenhöhe angleichen (Strg+H)](#zeilenhöhe-angleichen-strgh-menu-2)
 - [Spalte verschieben (Strg+V)](#spalte-verschieben)
 - [Variante anlegen](#variante-anlegen)
 - [File hinzuladen](#file-hinzuladen)
-- [Beispiele](#beispiel)
+- [Beispiele](#screenshots)
 ---
 ## Hilfe aufrufen   
 **`? on Click`:** Einmalig eingeschaltet â†’ Klick im Menü zeigt Hilfe des Menüeintrags.
@@ -110,6 +110,7 @@ Es wird ein Duplikat der aktuellen Variante angelegt. Danach müssen Spalten, Ti
 
 Wird als Variante(n) an die bestehenden Varianten angefügt. Die Varianten können über *Options â†’ weitere â†’ Sortierung* umsortiert werden.
 
+ScreenShots
 
 ### Beispiel fuer Verwalten An- und Verkaeufe einer Aktie  
 

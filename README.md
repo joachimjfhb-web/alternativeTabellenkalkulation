@@ -1,6 +1,6 @@
 # alternativeTabellenkalkulation
-*Diese weicht ab von üblicher Excel Funktionalität weil einfach,kompakt,schnell*  
-* ohne überfrachtete Funktionen*  
+*Diese weicht ab von üblicher Excel Funktionalität/Oberfläche weil einfach,kompakt,schnell*  
+*ohne überfrachtete Funktionen!*  
 
 # Hilfe Tabellenbearbeitung
 
@@ -131,6 +131,7 @@ Wird als Variante(n) an die bestehenden Varianten angefügt. Die Varianten könn
 
 ### zeigt ein Teil des Optionenfensters
 ![Ansicht Optionen](OptionenFenster.jpg)
+![Ansicht Optionen](OptionenFenster4.jpg)
 
 ---
 autor: Joachim Frank  
@@ -139,7 +140,9 @@ autor: Joachim Frank
   - autonom
   - encrypt
   - "Excel-Lite"
-maintainer:  
+  - 
+maintainer:
+
   name: Joachim Frank  
   kontakt: joachim.jf.hb@gmail.com
 ---

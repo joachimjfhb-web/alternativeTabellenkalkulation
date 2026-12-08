@@ -8,7 +8,6 @@ maintainer:
   name: Joachim Frank
   kontakt: joachim.jf.hb@gmail.com
 ---
-
 # alternativeTabellenkalkulation
 *Diese weicht ab von üblicher Excel Funktionalität weil einfach,kompakt,schnell*
 
@@ -136,4 +135,5 @@ Wird als Variante(n) an die bestehenden Varianten angefügt. Die Varianten könn
 ### Beispiel Wohnflächen verwalten
 ![Beispiel fuer Verwalten Wohnfläche](Wohnraum.jpg)
 
+### zeigt ein Teil des Optionenfensters
 ![Ansicht Optionen](OptionenFenster.jpg)

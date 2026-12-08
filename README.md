@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="de">
 <head>
   <meta charset="UTF-8">
@@ -10,9 +10,6 @@
   <meta name="author" content="Joachim Frank">
   
 </head>
-<body>
-  <!-- Dein Seiteninhalt -->
-</body>
 </html>  
 
 
@@ -162,6 +159,7 @@ autor: Joachim Frank
 maintainer:
 
   name: Joachim Frank  
-  kontakt: joachim.jf.hb@gmail.com  
+  ### kontakt: joachim.jf.hb@gmail.com  
+  
   
 ---

@@ -1,13 +1,15 @@
 ---
+autor: Joachim Frank
 tags:
   - VB6
   - autonom
   - encrypt
-  - Excel-Lite
+  - "Excel-Lite"
 maintainer:
   name: Joachim Frank
   kontakt: joachim.jf.hb@gmail.com
 ---
+  
 # alternativeTabellenkalkulation
 *Diese weicht ab von üblicher Excel Funktionalität weil einfach,kompakt,schnell*
 

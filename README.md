@@ -3,12 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <title>Meine Tabellenkalkulation</title>
-  
-  <!-- Suchmaschinen-Tags -->
   <meta name="description" content="kompakte Tabellenkalkulation mit Textintegration">
   <meta name="keywords" content="VB6, autonom, encrypt, Projekt">
   <meta name="author" content="Joachim Frank">
-  
 </head>
 </html>  
 
@@ -156,10 +153,9 @@ autor: Joachim Frank
   - encrypt
   - "Excel-Lite"
   - 
-maintainer:
 
-  name: Joachim Frank  
-  ### kontakt: joachim.jf.hb@gmail.com  
+name: Joachim Frank  
+kontakt: joachim.jf.hb@gmail.com  
   
   
 ---

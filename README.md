@@ -1,5 +1,6 @@
 # alternativeTabellenkalkulation
-*Diese weicht ab von üblicher Excel Funktionalität weil einfach,kompakt,schnell*
+*Diese weicht ab von üblicher Excel Funktionalität weil einfach,kompakt,schnell*  
+* ohne überfrachtete Funktionen*  
 
 # Hilfe Tabellenbearbeitung
 
@@ -123,20 +124,22 @@ Wird als Variante(n) an die bestehenden Varianten angefügt. Die Varianten könn
 
 ![Beispiel fuer Verwalten Strom,Wasser](Beispiel Strom Wasser.jpg)  
 
----
-autor: Joachim Frank
-tags:
-  - VB6
-  - autonom
-  - encrypt
-  - "Excel-Lite"
-maintainer:
-  name: Joachim Frank
-  kontakt: joachim.jf.hb@gmail.com
----
+
   
 ### Beispiel Wohnflächen verwalten
 ![Beispiel fuer Verwalten Wohnfläche](Wohnraum.jpg)
 
 ### zeigt ein Teil des Optionenfensters
 ![Ansicht Optionen](OptionenFenster.jpg)
+
+---
+autor: Joachim Frank  
+### tags:
+  - VB6
+  - autonom
+  - encrypt
+  - "Excel-Lite"
+maintainer:  
+  name: Joachim Frank  
+  kontakt: joachim.jf.hb@gmail.com
+---

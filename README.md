@@ -13,7 +13,8 @@ maintainer:
 
 # Hilfe Tabellenbearbeitung
 
-## Inhaltsverzeichnis
+## Inhaltsverzeichnis  
+
 
 - [Allgemeine Hinweise](#allgemeine-hinweise)
 - [Summe bilden (Strg+A)](#summe-bilden-strga)

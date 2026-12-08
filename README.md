@@ -1,3 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Meine Tabellenkalkulation</title>
+  
+  <!-- Suchmaschinen-Tags -->
+  <meta name="description" content="kompakte Tabellenkalkulation mit Textintegration">
+  <meta name="keywords" content="VB6, autonom, encrypt, Projekt">
+  <meta name="author" content="Joachim Frank">
+  
+</head>
+<body>
+  <!-- Dein Seiteninhalt -->
+</body>
+</html>  
+
+
 # alternativeTabellenkalkulation
 *Diese weicht ab von üblicher Excel Funktionalität/Oberfläche weil einfach,kompakt,schnell*  
 *ohne überfrachtete Funktionen!*  
@@ -144,5 +162,6 @@ autor: Joachim Frank
 maintainer:
 
   name: Joachim Frank  
-  kontakt: joachim.jf.hb@gmail.com
+  kontakt: joachim.jf.hb@gmail.com  
+  
 ---

@@ -1,15 +1,3 @@
----
-autor: Joachim Frank
-tags:
-  - VB6
-  - autonom
-  - encrypt
-  - "Excel-Lite"
-maintainer:
-  name: Joachim Frank
-  kontakt: joachim.jf.hb@gmail.com
----
-  
 # alternativeTabellenkalkulation
 *Diese weicht ab von üblicher Excel Funktionalität weil einfach,kompakt,schnell*
 
@@ -135,6 +123,18 @@ Wird als Variante(n) an die bestehenden Varianten angefügt. Die Varianten könn
 
 ![Beispiel fuer Verwalten Strom,Wasser](Beispiel Strom Wasser.jpg)  
 
+---
+autor: Joachim Frank
+tags:
+  - VB6
+  - autonom
+  - encrypt
+  - "Excel-Lite"
+maintainer:
+  name: Joachim Frank
+  kontakt: joachim.jf.hb@gmail.com
+---
+  
 ### Beispiel Wohnflächen verwalten
 ![Beispiel fuer Verwalten Wohnfläche](Wohnraum.jpg)
 
